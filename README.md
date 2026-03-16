@@ -107,7 +107,3 @@ EduCMS/
 │   └── package.json
 └── README.md
 ```
-
-## License
-
-MIT
